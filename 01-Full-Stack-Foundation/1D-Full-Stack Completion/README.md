@@ -1,26 +1,26 @@
-# Phase 1D: Full-Stack Completion
+# 1D Full-Stack Completion
 
-This phase combines my front-end and back-end skills to build fully functional full-stack applications. You will implement secure user authentication, REST APIs, and deploy projects with continuous integration.
+Both sides together, safe and online.
 
-You will also learn basic end-to-end testing and improve application security.
+## Steps
 
-## ✅ Learning Goals
+1. Connecting Front-End to Back-End
+2. Deploying Web Applications
+3. Web Security Fundamentals
+4. Data Security
+5. Common Attacks on Web Applications
+6. Fundamentals of Operating Systems
+7. DevOps Fundamentals
+8. Project: E-Commerce App (Client)
+9. Docker basics (my addition): packing one app and its database
 
-- Integrate front-end and back-end with RESTful APIs
-- Implement secure user authentication
-- Set up CI/CD pipelines with GitHub Actions or similar tools
-- Write end-to-end tests using Cypress or Playwright
-- Perform basic security audits on my applications
+## Done when
 
-## 🧰 Technologies & Tools
+I can put a complete app online, with login, and publish an update without doing it all by hand.
 
-- **Node.js / Express.js** – [Node.js Docs](https://nodejs.org/en/docs/) / [Express Docs](https://expressjs.com/)  
-- **React** – [React Docs](https://reactjs.org/docs/getting-started.html)  
-- **GitHub Actions** – [GitHub Actions Docs](https://docs.github.com/en/actions)  
-- **Cypress** – [Cypress Docs](https://docs.cypress.io/)  
-- **Netlify** – [Netlify Docs](https://docs.netlify.com/)  
-- **Mocha (Testing)** – [Mocha Docs](https://mochajs.org/)
+## Links
 
-## 📌 Notes
-
-This phase polishes my portfolio with full-stack projects. Emphasise security and testing. Automate my workflows to improve deployment speed and reliability.
+- [GitHub Actions](https://docs.github.com/en/actions)
+- [Docker: get started](https://docs.docker.com/get-started/)
+- [OWASP Top Ten](https://owasp.org/www-project-top-ten/)
+- [Playwright](https://playwright.dev/docs/intro)

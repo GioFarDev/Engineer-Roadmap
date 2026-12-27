@@ -1,31 +1,43 @@
-# Phase 1A: Front-End Development
+# 1A Front-End Foundations
 
-This phase lays the foundation for my career as a developer. The primary goal is to become proficient in the core technologies of the modern web — focusing on structure, style, and interactivity. You’ll build static and dynamic web pages while gaining strong skills in semantic HTML, responsive CSS, and modern JavaScript, including React and state management with Redux.
+What people see and use: structure, style and interaction.
 
-You will also explore modern tooling, project organisation, and deploy basic projects online.
+I'm coming back to this after a break. I review HTML and CSS through my old exercises, and I start JavaScript again from zero, typing everything.
 
-## ✅ Learning Goals
+## Steps
 
-- Understand how the web works (HTTP, DNS, hosting, browsers)
-- Write accessible, semantic HTML
-- Style interfaces with clean, responsive CSS (including Flex-box & Grid)
-- Master JavaScript fundamentals (DOM, events, loops, functions, conditionals)
-- Develop React components and manage state with Redux
-- Use browser dev tools effectively
-- Write unit and integration tests with Mocha
-- Host and deploy websites using modern platforms
+After the HTML and CSS review:
 
-## 🧰 Technologies & Tools
+**Building Interactive Websites**
 
-- **HTML5** – [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/HTML)  
-- **CSS3** – [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS)  
-- **JavaScript (ES6+)** – [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)  
-- **React** – [React Docs](https://reactjs.org/docs/getting-started.html)  
-- **Redux** – [Redux Docs](https://redux.js.org/introduction/getting-started)  
-- **Git** – [Git Official](https://git-scm.com/doc) / [GitHub Docs](https://docs.github.com/)  
-- **Mocha (Testing)** – [Mocha Docs](https://mochajs.org/)  
-- **Netlify** – [Netlify Docs](https://docs.netlify.com/)
+1. JavaScript Syntax, Part I
+2. JavaScript Syntax, Part II
+3. Git and GitHub, Part I
+4. Project: JavaScript Syntax
+5. Building Interactive Websites
+6. Making a Website Accessible
+7. Project: Personal Portfolio Website (**my photography site**)
 
-## 📌 Notes
+**Front-End Development**
 
-This is the largest phase in terms of individual modules. Focus on practical coding and building projects. Utilise testing frameworks like Mocha early to build good habits. Use flashcards (e.g., Anki) and progressively increase project complexity.
+8. JavaScript Syntax, Part III
+9. JavaScript Testing
+10. Async JavaScript and HTTP Requests
+11. Web Apps
+12. React, Part I
+13. React, Part II
+14. Redux
+15. Git and GitHub, Part II
+16. Project: Reddit Client
+
+## Done when
+
+I can build a small interactive page on my own, without an AI agent, and explain every line.
+
+## Links
+
+- [MDN: HTML](https://developer.mozilla.org/en-US/docs/Web/HTML), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS), [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+- [React](https://react.dev/learn)
+- [Redux](https://redux.js.org/introduction/getting-started)
+- [Mocha](https://mochajs.org/)
+- [Git](https://git-scm.com/doc)

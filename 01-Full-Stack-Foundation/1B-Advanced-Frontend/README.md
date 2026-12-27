@@ -1,28 +1,22 @@
-# Phase 1B: Advanced Front-End
+# 1B Advanced Front-End
 
-This phase deepens my front-end expertise by introducing TypeScript, advanced React frameworks such as Next.js, and exploring Angular. The goal is to build highly maintainable, scalable applications using typed languages and modern frameworks.
+My own addition to the course: the tools I use in my projects and the ones companies ask for.
 
-You will also develop skills in server-side rendering, routing, and state management to prepare for advanced projects.
+## What I learn
 
-## ✅ Learning Goals
+1. **TypeScript:** most of my apps are written in it
+2. **Next.js:** pages prepared on the server, routing, API routes
+3. **Tailwind CSS** and testing with **Vitest**
+4. **Angular:** a small course, once React feels easy
 
-- Learn and apply TypeScript with React
-- Understand Next.js fundamentals (SSR, routing, API routes)
-- Explore Angular architecture and build simple apps
-- Strengthen my knowledge of component-driven design and state management
-- Build portfolio projects with multiple frameworks
+## Done when
 
-## 🧰 Technologies & Tools
+I can read the TypeScript in my own apps and change it safely, and I've built one small thing with Next.js.
 
-- **TypeScript** – [TypeScript Docs](https://www.typescriptlang.org/docs/)  
-- **Next.js** – [Next.js Docs](https://nextjs.org/docs)  
-- **Angular** – [Angular Docs](https://angular.io/docs)  
-- **React** – [React Docs](https://reactjs.org/docs/getting-started.html)  
-- **Redux** – [Redux Docs](https://redux.js.org/introduction/getting-started)  
-- **Git** – [Git Official](https://git-scm.com/doc) / [GitHub Docs](https://docs.github.com/)  
-- **Mocha (Testing)** – [Mocha Docs](https://mochajs.org/)  
-- **Netlify** – [Netlify Docs](https://docs.netlify.com/)
+## Links
 
-## 📌 Notes
-
-This phase requires you to transition my JavaScript knowledge into typed and framework-driven development. Focus on project-based learning and mastering new paradigms introduced by Next.js and Angular.
+- [TypeScript](https://www.typescriptlang.org/docs/)
+- [Next.js](https://nextjs.org/docs)
+- [Tailwind CSS](https://tailwindcss.com/docs)
+- [Vitest](https://vitest.dev/guide/)
+- [Angular](https://angular.dev/)
