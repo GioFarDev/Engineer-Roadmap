@@ -1,8 +1,18 @@
-# 1C Back-End Fundamentals
+# Phase 1C: Back-End Development
 
-The part people don't see: it receives requests, checks them, and stores the data.
+This phase focuses on back-end development fundamentals using Node.js, Express.js, and PostgreSQL. I’ll learn to build RESTful APIs, design relational databases, and handle server-side logic.
 
-## Steps
+Job hunting begins in this phase, so I’ll be applying for junior front-end roles while strengthening back-end skills.
+
+## ✅ Learning Goals
+
+- Build and deploy REST APIs with Node.js and Express.js
+- Design and implement PostgreSQL databases
+- Understand authentication and user management basics
+- Learn back-end debugging and testing methods
+- Prepare for job interviews with practical back-end knowledge
+
+## 📚 Course Order (Codecademy)
 
 1. Introduction to Back-End
 2. Build a Back-End with Express.js
@@ -16,13 +26,14 @@ The part people don't see: it receives requests, checks them, and stores the dat
 10. API Development with Swagger and OpenAPI
 11. Project: E-Commerce App (REST API)
 
-## Done when
+## 🧰 Technologies & Tools
 
-I can design a small database and build the API for it, with login and tests.
+- **Node.js** – [Node.js Docs](https://nodejs.org/en/docs/)  
+- **Express.js** – [Express Docs](https://expressjs.com/en/starter/installing.html)  
+- **PostgreSQL** – [PostgreSQL Docs](https://www.postgresql.org/docs/)  
+- **Git** – [Git Official](https://git-scm.com/doc) / [GitHub Docs](https://docs.github.com/)  
+- **Mocha (Testing)** – [Mocha Docs](https://mochajs.org/)
 
-## Links
+## 📌 Notes
 
-- [Node.js](https://nodejs.org/en/docs)
-- [Express](https://expressjs.com/)
-- [PostgreSQL](https://www.postgresql.org/docs/)
-- [OpenAPI](https://swagger.io/specification/)
+Continue applying for front-end roles actively while building back-end projects. Focus on understanding REST principles and database schema design. Use testing to ensure API reliability.
